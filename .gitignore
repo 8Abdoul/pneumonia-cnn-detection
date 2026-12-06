@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données et modèles (trop lourds pour GitHub)
+chest_xray/
+data/
+*.zip
+*.pt
+splits/

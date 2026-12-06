@@ -1,0 +1,4 @@
+,accuracy,sensibilite,specificite,auc
+SGD,0.8558,0.9179,0.7521,0.9305
+Momentum,0.8654,0.9308,0.7564,0.9469
+Adam,0.891,0.8769,0.9145,0.9569
